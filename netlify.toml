@@ -1,0 +1,14 @@
+[build]
+  base = "frontend"
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/app"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/app/*"
+  to = "/index.html"
+  status = 200
